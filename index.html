@@ -308,7 +308,7 @@ body:has(.sticky-bar.on) .wa-float{bottom:calc(84px + env(safe-area-inset-bottom
   <div class="trust">
     <div class="in">
       <div class="cell"><b>توصيل في الدقي</b>حتى 1 صباحاً</div>
-      <div class="cell"><b>الدفع</b>كاش · فيزا · إنستاباي · فودافون كاش</div>
+      <div class="cell"><b>الدفع</b>إنستاباي · فودافون كاش</div>
       <div class="cell"><b>الطلب</b>يتكتب جاهز على واتساب</div>
     </div>
   </div>
@@ -362,9 +362,7 @@ body:has(.sticky-bar.on) .wa-float{bottom:calc(84px + env(safe-area-inset-bottom
         <div class="field">
           <label>طريقة الدفع</label>
           <div class="pay-grid" id="payGrid">
-            <button type="button" class="pay on" data-pay="كاش">💵 كاش</button>
-            <button type="button" class="pay" data-pay="فيزا">💳 فيزا</button>
-            <button type="button" class="pay" data-pay="إنستاباي">📲 إنستاباي</button>
+            <button type="button" class="pay on" data-pay="إنستاباي">📲 إنستاباي</button>
             <button type="button" class="pay" data-pay="فودافون كاش">🔴 فودافون كاش</button>
           </div>
         </div>
@@ -672,7 +670,7 @@ body:has(.sticky-bar.on) .wa-float{bottom:calc(84px + env(safe-area-inset-bottom
     lines.push('الموبايل: ' + ($('#coPhone').value.trim() || '-'));
     lines.push('المنطقة: ' + $('#coArea').value);
     lines.push('العنوان: ' + ($('#coAddr').value.trim() || '-'));
-    lines.push('الدفع: ' + (document.querySelector('.pay.on') ? document.querySelector('.pay.on').getAttribute('data-pay') : 'كاش'));
+    lines.push('الدفع: ' + (document.querySelector('.pay.on') ? document.querySelector('.pay.on').getAttribute('data-pay') : 'إنستاباي'));
     var notes = $('#coNotes').value.trim();
     if (notes) lines.push('ملاحظات: ' + notes);
     return lines.join('\n');
